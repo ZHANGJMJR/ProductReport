@@ -1,0 +1,13 @@
+C:\Users\Administrator\source\repos\ProductReport\ProductReport\bin\Debug\ProductReport.dll
+C:\Users\Administrator\source\repos\ProductReport\ProductReport\bin\Debug\ProductReport.pdb
+C:\Users\Administrator\source\repos\ProductReport\ProductReport\bin\Debug\ProductReport.dll.manifest
+C:\Users\Administrator\source\repos\ProductReport\ProductReport\bin\Debug\ProductReport.vsto
+C:\Users\Administrator\source\repos\ProductReport\ProductReport\bin\Debug\Microsoft.Office.Tools.Common.v4.0.Utilities.dll
+C:\Users\Administrator\source\repos\ProductReport\ProductReport\obj\Debug\ProductReport.csproj.AssemblyReference.cache
+C:\Users\Administrator\source\repos\ProductReport\ProductReport\obj\Debug\ProductReport.Properties.Resources.resources
+C:\Users\Administrator\source\repos\ProductReport\ProductReport\obj\Debug\ProductReport.Ribbon1.resources
+C:\Users\Administrator\source\repos\ProductReport\ProductReport\obj\Debug\ProductReport.csproj.GenerateResource.cache
+C:\Users\Administrator\source\repos\ProductReport\ProductReport\obj\Debug\ProductReport.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\ProductReport\ProductReport\obj\Debug\ProductR.11614A5C.Up2Date
+C:\Users\Administrator\source\repos\ProductReport\ProductReport\obj\Debug\ProductReport.dll
+C:\Users\Administrator\source\repos\ProductReport\ProductReport\obj\Debug\ProductReport.pdb
